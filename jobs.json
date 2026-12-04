@@ -1,12 +1,76 @@
 {
-  "generated_at": "2026-12-04T09:28:09",
-  "generated_display": "December 04, 2026 at 09:28 AM",
+  "generated_at": "2026-12-04T20:09:54",
+  "generated_display": "December 04, 2026 at 08:09 PM",
   "counts": {
-    "total": 565,
-    "rn": 471,
-    "aprn": 94
+    "total": 569,
+    "rn": 474,
+    "aprn": 95
   },
   "jobs": [
+    {
+      "title": "Primary Care RN - Torrington",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168597/primary-care-rn-torrington",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Primary Care RN PPV Torrington",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168595/primary-care-rn-ppv-torrington",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "RN-EMERGENCY DEPARTMENT NURSE RESIDENCY PROGRAM-February 2027",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94349",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "RN-Operating Room Nurse Residency Program and Experienced OR RNS",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New Haven, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/81620",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "REGISTERED NURSE-Med Surg Oncology RN",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/90115",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Full-Time Acute Dialysis RN",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New London, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94288",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Per Diem Hemodialysis RN",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New London, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94285",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "ED Sitter",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New Haven, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/91624",
+      "posted": "2026-12-04"
+    },
     {
       "title": "Registered Nurse - Intermittent (Acute Care)",
       "role": "RN",
@@ -14,6 +78,70 @@
       "location": "West Haven, Connecticut",
       "url": "https://www.usajobs.gov:443/job/895099800",
       "posted": "2026-12-04"
+    },
+    {
+      "title": "REGISTERED NURSE-Critical Care ICU-Milford Campus",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "Milford, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94078",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Home Infusion Registered Nurse",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New Haven, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/87139",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "REGISTERED NURSE-Inpatient Oncology RN",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/90110",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Per Diem RN - 5.4 Cardiac",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New London, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94291",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Pediatric Ambulatory Medical Assistant",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "NEW HAVEN, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/92461",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "Registered Nurse - Graduate Nurse (RN, GN) - Surgical A4",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168575/registered-nurse-graduate-nurse-rn-gn-surgical-a4",
+      "posted": "2026-12-04"
+    },
+    {
+      "title": "APP – Vascular Surgery (Inpatient)",
+      "role": "APRN",
+      "employer": "Yale New Haven Health",
+      "location": "NEW HAVEN, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94121",
+      "posted": "2026-12-03"
+    },
+    {
+      "title": "APP – Cardiac Surgery (Outpatient)",
+      "role": "APRN",
+      "employer": "Yale New Haven Health",
+      "location": "NEW HAVEN, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/94118",
+      "posted": "2026-12-03"
     },
     {
       "title": "New Graduate Nurse- Pediatric Medicine and Cardiology with Residency",
@@ -32,14 +160,6 @@
       "posted": "2026-12-03"
     },
     {
-      "title": "APP",
-      "role": "APRN",
-      "employer": "Yale New Haven Health",
-      "location": "NEW HAVEN, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/94118",
-      "posted": "2026-12-03"
-    },
-    {
       "title": "Registered Nurse Infusion-Hematology Clinic",
       "role": "RN",
       "employer": "Yale New Haven Health",
@@ -53,14 +173,6 @@
       "employer": "Yale New Haven Health",
       "location": "Bridgeport, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/94061",
-      "posted": "2026-12-03"
-    },
-    {
-      "title": "REGISTERED NURSE-Critical Care ICU-Milford Campus",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "Milford, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/94078",
       "posted": "2026-12-03"
     },
     {
@@ -160,14 +272,6 @@
       "posted": "2026-12-02"
     },
     {
-      "title": "Registered Nurse (RN) - Ambulatory Surgery Center (Per Diem)",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Willimantic, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168382/registered-nurse-rn-ambulatory-surgery-center-per-diem",
-      "posted": "2026-12-02"
-    },
-    {
       "title": "Clincial Tech - Union - Intermediate Care Unit - Per Diem",
       "role": "RN",
       "employer": "Yale New Haven Health",
@@ -181,14 +285,6 @@
       "employer": "Yale New Haven Health",
       "location": "NEW HAVEN, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/93929",
-      "posted": "2026-12-02"
-    },
-    {
-      "title": "Clinical Tech - Union - Surgical/Neuro ICU - Fulltime Days",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "NEW HAVEN, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/93930",
       "posted": "2026-12-02"
     },
     {
@@ -381,14 +477,6 @@
       "employer": "Hartford HealthCare",
       "location": "Meriden, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26168268/registered-nurse-rn-wound-care",
-      "posted": "2026-12-01"
-    },
-    {
-      "title": "Registered Nurse - Graduate Nurse (RN, GN) - Oncology A2",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168270/registered-nurse-graduate-nurse-rn-gn-oncology-a2",
       "posted": "2026-12-01"
     },
     {
@@ -984,6 +1072,14 @@
       "posted": "2026-11-24"
     },
     {
+      "title": "RN Emergency Department",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168008/rn-emergency-department",
+      "posted": "2026-11-24"
+    },
+    {
       "title": "Surgical technologist",
       "role": "APRN",
       "employer": "Yale New Haven Health",
@@ -1005,6 +1101,14 @@
       "employer": "Yale New Haven Health",
       "location": "Bridgeport, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/87530",
+      "posted": "2026-11-24"
+    },
+    {
+      "title": "Registered Nurse (RN) - OR General Surgery",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168009/registered-nurse-rn-or-general-surgery",
       "posted": "2026-11-24"
     },
     {
@@ -1117,6 +1221,14 @@
       "employer": "Yale New Haven Health",
       "location": "Bridgeport, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/90050",
+      "posted": "2026-11-23"
+    },
+    {
+      "title": "RN-Case Manager",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/93096",
       "posted": "2026-11-23"
     },
     {
@@ -1456,6 +1568,14 @@
       "posted": "2026-11-19"
     },
     {
+      "title": "Assistant Nurse Manager (RN) - Behavioral Health",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Manchester, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26167686/assistant-nurse-manager-rn-behavioral-health",
+      "posted": "2026-11-18"
+    },
+    {
       "title": "Registered Nurse (RN)- Post Anesthesia Care Unit",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1624,14 +1744,6 @@
       "posted": "2026-11-17"
     },
     {
-      "title": "Physician Assistant / Nurse Practitioner, Sarcoma Oncology",
-      "role": "APRN",
-      "employer": "Yale New Haven Health",
-      "location": "NEW HAVEN, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/92654",
-      "posted": "2026-11-17"
-    },
-    {
       "title": "Assistant Patient Services Nurse Manager-Neuro/Surgical Intermediate Care",
       "role": "RN",
       "employer": "Yale New Haven Health",
@@ -1656,11 +1768,27 @@
       "posted": "2026-11-17"
     },
     {
+      "title": "Medicine to MICU Registered Nurse Pathway Program",
+      "role": "RN",
+      "employer": "Yale New Haven Health",
+      "location": "New Haven, Connecticut",
+      "url": "https://jobs.ynhhs.org/jobs/87172",
+      "posted": "2026-11-17"
+    },
+    {
       "title": "REGISTERED NURSE-HVC Stroke RN",
       "role": "RN",
       "employer": "Yale New Haven Health",
       "location": "Bridgeport, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/91847",
+      "posted": "2026-11-17"
+    },
+    {
+      "title": "Registered Nurse (RN) - Progressive Care (PCU)",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Meriden, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26167644/registered-nurse-rn-progressive-care-pcu",
       "posted": "2026-11-17"
     },
     {
@@ -1736,14 +1864,6 @@
       "posted": "2026-11-16"
     },
     {
-      "title": "RN-Case Manager",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/93097",
-      "posted": "2026-11-16"
-    },
-    {
       "title": "Staff RN NICU, PER DIEM NIGHTS",
       "role": "RN",
       "employer": "Stamford Health",
@@ -1773,22 +1893,6 @@
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167577/registered-nurse-rn-nicu",
-      "posted": "2026-11-16"
-    },
-    {
-      "title": "Registered Nurse (RN) -OR General Surgery",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167528/registered-nurse-rn-or-general-surgery",
-      "posted": "2026-11-16"
-    },
-    {
-      "title": "Registered Nurse - Graduate Nurse (RN, GN) - Cardiology E4",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167573/registered-nurse-graduate-nurse-rn-gn-cardiology-e4",
       "posted": "2026-11-16"
     },
     {
@@ -1976,14 +2080,6 @@
       "posted": "2026-11-13"
     },
     {
-      "title": "Medicine to MICU Registered Nurse Pathway Program",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "New Haven, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/87780",
-      "posted": "2026-11-13"
-    },
-    {
       "title": "Registered Nurse; Registered Nurse",
       "role": "RN",
       "employer": "Yale New Haven Health",
@@ -2021,14 +2117,6 @@
       "employer": "Hartford HealthCare",
       "location": "Vernon, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167391/assistant-nurse-manager-rn-behavioral-health",
-      "posted": "2026-11-12"
-    },
-    {
-      "title": "Registered Nurse (RN) - Rheumatology / Allergy",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167335/registered-nurse-rn-rheumatology-allergy",
       "posted": "2026-11-12"
     },
     {
@@ -2140,7 +2228,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Mansfield Center, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167346/registered-nurse-rn-inpatient-adult-unit",
+      "url": "https://www.hhccareers.org/us/en/job/26167348/registered-nurse-rn-inpatient-adult-unit",
       "posted": "2026-11-12"
     },
     {
@@ -2164,7 +2252,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Mansfield Center, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167359/registered-nurse-rn-inpatient-child-adolescent-unit",
+      "url": "https://www.hhccareers.org/us/en/job/26167353/registered-nurse-rn-inpatient-child-adolescent-unit",
       "posted": "2026-11-12"
     },
     {
@@ -2352,35 +2440,11 @@
       "posted": "2026-11-10"
     },
     {
-      "title": "Registered Nurse (RN) - Medicine StepDown",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167154/registered-nurse-rn-medicine-stepdown",
-      "posted": "2026-11-10"
-    },
-    {
       "title": "Registered Nurse (RN) - GI Endoscopy",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Torrington, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167172/registered-nurse-rn-gi-endoscopy",
-      "posted": "2026-11-10"
-    },
-    {
-      "title": "Registered Nurse (RN) -OR Ambulatory PACU",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167176/registered-nurse-rn-or-ambulatory-pacu",
-      "posted": "2026-11-10"
-    },
-    {
-      "title": "Registered Nurse - Graduate Nurse (RN, GN) - Surgical A4",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167159/registered-nurse-graduate-nurse-rn-gn-surgical-a4",
       "posted": "2026-11-10"
     },
     {
@@ -2596,7 +2660,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "New Britain, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166974/rn-emergency-department",
+      "url": "https://www.hhccareers.org/us/en/job/26166995/rn-emergency-department",
       "posted": "2026-11-06"
     },
     {
@@ -2712,14 +2776,6 @@
       "posted": "2026-11-05"
     },
     {
-      "title": "Registered Nurse (RN) - Progressive Care (PCU)",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Meriden, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166886/registered-nurse-rn-progressive-care-pcu",
-      "posted": "2026-11-05"
-    },
-    {
       "title": "Emergency Medicine Physician Assistant or Nurse Practitioner",
       "role": "APRN",
       "employer": "Hartford HealthCare",
@@ -2733,14 +2789,6 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166835/registered-nurse-rn-vascular",
-      "posted": "2026-11-04"
-    },
-    {
-      "title": "Primary Care RN",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166871/primary-care-rn",
       "posted": "2026-11-04"
     },
     {
@@ -2880,6 +2928,14 @@
       "posted": "2026-11-04"
     },
     {
+      "title": "Registered Nurse (RN) - Surgical A4 (Per Diem)",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26166813/registered-nurse-rn-surgical-a4-per-diem",
+      "posted": "2026-11-04"
+    },
+    {
       "title": "Registered Nurse (RN) - Surgical ICU",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -2909,14 +2965,6 @@
       "employer": "Hartford HealthCare",
       "location": "Bridgeport, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166792/registered-nurse-rn-cardiovascular",
-      "posted": "2026-11-04"
-    },
-    {
-      "title": "Registered Nurse (RN) - Surgical A4",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166813/registered-nurse-rn-surgical-a4",
       "posted": "2026-11-04"
     },
     {
@@ -2989,6 +3037,14 @@
       "employer": "Hartford HealthCare",
       "location": "Torrington, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166746/registered-nurse-rn-telemetry",
+      "posted": "2026-11-03"
+    },
+    {
+      "title": "Registered Nurse (RN) - Float Pool",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26166766/registered-nurse-rn-float-pool",
       "posted": "2026-11-03"
     },
     {
@@ -3328,6 +3384,14 @@
       "posted": "2026-10-28"
     },
     {
+      "title": "Nurse Manager Emergency Department",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26166433/nurse-manager-emergency-department",
+      "posted": "2026-10-28"
+    },
+    {
       "title": "Nurse Manager Pre Op/PACU, Fulltime",
       "role": "RN",
       "employer": "Stamford Health",
@@ -3464,14 +3528,6 @@
       "posted": "2026-10-27"
     },
     {
-      "title": "Registered Nurse (RN) - ED",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166322/registered-nurse-rn-ed",
-      "posted": "2026-10-27"
-    },
-    {
       "title": "Registered Nurse (RN) - Emergency Room",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -3565,14 +3621,6 @@
       "employer": "Yale New Haven Health",
       "location": "NEW HAVEN, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/89252",
-      "posted": "2026-10-26"
-    },
-    {
-      "title": "Registered Nurse (RN) - Float Pool",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166298/registered-nurse-rn-float-pool",
       "posted": "2026-10-26"
     },
     {
@@ -3732,7 +3780,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Westport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166043/registered-nurse-rn-float-nurse",
+      "url": "https://www.hhccareers.org/us/en/job/26166024/registered-nurse-rn-float-nurse",
       "posted": "2026-10-21"
     },
     {
@@ -3952,6 +4000,14 @@
       "posted": "2026-10-19"
     },
     {
+      "title": "Urology - Physician Assistant or Nurse Practitioner",
+      "role": "APRN",
+      "employer": "Hartford HealthCare",
+      "location": "New Britain, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26165771/urology-physician-assistant-or-nurse-practitioner",
+      "posted": "2026-10-16"
+    },
+    {
       "title": "Milieu Counselor - General Adult",
       "role": "RN",
       "employer": "Yale New Haven Health",
@@ -3965,14 +4021,6 @@
       "employer": "Yale New Haven Health",
       "location": "NEW HAVEN, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/92042",
-      "posted": "2026-10-16"
-    },
-    {
-      "title": "36Hr Night Shift RN - 6.2 Med/Surg Oncology",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "New London, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/92089",
       "posted": "2026-10-16"
     },
     {
@@ -4160,14 +4208,6 @@
       "posted": "2026-10-13"
     },
     {
-      "title": "Registered Nurse (RN) - OR General Surgery",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165605/registered-nurse-rn-or-general-surgery",
-      "posted": "2026-10-13"
-    },
-    {
       "title": "Nursing Professional Development Practitioner (RN) - Cardiology Nurse Educator",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -4270,14 +4310,6 @@
       "location": "Norwich, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26165467/registered-nurse-rn-or-general-surgery",
       "posted": "2026-10-09"
-    },
-    {
-      "title": "RN New grads or Experienced RNS-operating Room",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "New Haven, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/81620",
-      "posted": "2026-10-08"
     },
     {
       "title": "Surgical to SICU Registered Nurse Pathway Program",
@@ -4464,6 +4496,14 @@
       "posted": "2026-10-06"
     },
     {
+      "title": "Registered Nurse (RN) -OR General Surgery",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26165263/registered-nurse-rn-or-general-surgery",
+      "posted": "2026-10-06"
+    },
+    {
       "title": "Home-based Geriatrics - Nurse Practitioner or Physician Assistant",
       "role": "APRN",
       "employer": "Hartford HealthCare",
@@ -4509,14 +4549,6 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26165184/registered-nurse-rn-medicine-icu",
-      "posted": "2026-10-05"
-    },
-    {
-      "title": "Registered Nurse (RN) - Adolescent Psych",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Westport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165238/registered-nurse-rn-adolescent-psych",
       "posted": "2026-10-05"
     },
     {
