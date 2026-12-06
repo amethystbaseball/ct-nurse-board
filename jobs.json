@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T23:41:46",
-  "generated_display": "December 05, 2026 at 11:41 PM",
+  "generated_at": "2026-12-06T05:00:03",
+  "generated_display": "December 06, 2026 at 05:00 AM",
   "counts": {
-    "total": 565,
-    "rn": 473,
-    "aprn": 92
+    "total": 559,
+    "rn": 468,
+    "aprn": 91
   },
   "jobs": [
     {
@@ -4478,54 +4478,6 @@
       "location": "Hamden, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/91306",
       "posted": "2026-10-07"
-    },
-    {
-      "title": "Staff RN - Medicine, Days FT",
-      "role": "RN",
-      "employer": "Stamford Health",
-      "location": "Stamford, CT, United States",
-      "url": "https://fa-ewfb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/6132",
-      "posted": "2026-10-06"
-    },
-    {
-      "title": "Assistant Nurse Manager- NICU",
-      "role": "RN",
-      "employer": "Connecticut Children's",
-      "location": "Hartford, CT, United States",
-      "url": "https://fa-evav-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/connecticutchildrenscareers/job/5720",
-      "posted": "2026-10-06"
-    },
-    {
-      "title": "Psychiatric Mental Health Nurse Practitioner - Adult Intensive Outpatient Program (IOP)",
-      "role": "APRN",
-      "employer": "Yale New Haven Health",
-      "location": "STAMFORD, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/91323",
-      "posted": "2026-10-06"
-    },
-    {
-      "title": "Assistant Patient Services Nurse Manager-Surgical ICU",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "NEW HAVEN, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/84484",
-      "posted": "2026-10-06"
-    },
-    {
-      "title": "Assistant Patient Services Nurse Manager- Neuro/Surgical Intermediate Care",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "NEW HAVEN, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/86547",
-      "posted": "2026-10-06"
-    },
-    {
-      "title": "Infusion RN; Registered Nurse",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "Fairfield, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/91374",
-      "posted": "2026-10-06"
     }
   ]
 }
