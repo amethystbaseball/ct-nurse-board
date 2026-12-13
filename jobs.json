@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T21:21:59",
-  "generated_display": "December 12, 2026 at 09:21 PM",
+  "generated_at": "2026-12-13T10:57:39",
+  "generated_display": "December 13, 2026 at 10:57 AM",
   "counts": {
-    "total": 582,
-    "rn": 487,
+    "total": 577,
+    "rn": 482,
     "aprn": 95
   },
   "jobs": [
@@ -4622,46 +4622,6 @@
       "location": "Fairfield, Connecticut",
       "url": "https://jobs.ynhhs.org/jobs/87438",
       "posted": "2026-10-14"
-    },
-    {
-      "title": "Registered Nurse - Emergency Department",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Manchester, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165603/registered-nurse-emergency-department",
-      "posted": "2026-10-13"
-    },
-    {
-      "title": "Registered Nurse (RN) - Cardiology (Per Diem)",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Willimantic, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165577/registered-nurse-rn-cardiology-per-diem",
-      "posted": "2026-10-13"
-    },
-    {
-      "title": "Registered Nurse (RN) - Cognitive and Memory Disorders",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Wethersfield, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165578/registered-nurse-rn-cognitive-and-memory-disorders",
-      "posted": "2026-10-13"
-    },
-    {
-      "title": "REGISTERED NURSE-Med Surg M3W RN-Milford Campus",
-      "role": "RN",
-      "employer": "Yale New Haven Health",
-      "location": "Milford, Connecticut",
-      "url": "https://jobs.ynhhs.org/jobs/91936",
-      "posted": "2026-10-13"
-    },
-    {
-      "title": "Registered Nurse (RN) - OR General Surgery",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26165605/registered-nurse-rn-or-general-surgery",
-      "posted": "2026-10-13"
     }
   ]
 }
