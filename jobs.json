@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T16:22:49",
-  "generated_display": "December 19, 2026 at 04:22 PM",
+  "generated_at": "2026-12-19T20:49:53",
+  "generated_display": "December 19, 2026 at 08:49 PM",
   "counts": {
-    "total": 281,
-    "rn": 236,
+    "total": 283,
+    "rn": 238,
     "aprn": 45
   },
   "jobs": [
@@ -109,6 +109,14 @@
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169218/registered-nurse-graduate-nurse-rn-gn-med-surg-a3",
+      "posted": "2026-12-15"
+    },
+    {
+      "title": "Operating Room RN",
+      "role": "RN",
+      "employer": "Trinity Health Of New England",
+      "location": "Saint Francis Hospital - Hartford, CT",
+      "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Hospital---Hartford-CT/Operating-Room-RN_00713169",
       "posted": "2026-12-15"
     },
     {
@@ -2254,6 +2262,14 @@
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26165968/registered-nurse-rn-gn-oncology",
       "posted": "2026-10-20"
+    },
+    {
+      "title": "Operating Room RN",
+      "role": "RN",
+      "employer": "Trinity Health Of New England",
+      "location": "Saint Mary's Hospital Waterbury, CT",
+      "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Marys-Hospital-Waterbury-CT/Operating-Room-RN_00707840",
+      "posted": "2026-06-02"
     }
   ]
 }
