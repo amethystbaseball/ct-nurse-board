@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T21:19:55",
-  "generated_display": "December 26, 2026 at 09:19 PM",
+  "generated_at": "2026-12-27T03:39:37",
+  "generated_display": "December 27, 2026 at 03:39 AM",
   "counts": {
-    "total": 257,
-    "rn": 210,
-    "aprn": 47
+    "total": 252,
+    "rn": 206,
+    "aprn": 46
   },
   "jobs": [
     {
@@ -165,14 +165,6 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169448/ob-hospitalist-nurse-practitioner-or-physician-assistant",
-      "posted": "2026-12-18"
-    },
-    {
-      "title": "Registered Nurse (RN) - OR Ambulatory PACU",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169431/registered-nurse-rn-or-ambulatory-pacu",
       "posted": "2026-12-18"
     },
     {
@@ -992,6 +984,14 @@
       "posted": "2026-12-02"
     },
     {
+      "title": "Registered Nurse (RN) - OR Ambulatory PACU",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168393/registered-nurse-rn-or-ambulatory-pacu",
+      "posted": "2026-12-02"
+    },
+    {
       "title": "Registered Nurse (RN, GN) - Step Down Medicine",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1472,6 +1472,14 @@
       "posted": "2026-11-16"
     },
     {
+      "title": "Registered Nurse (RN) - NICU",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26167577/registered-nurse-rn-nicu",
+      "posted": "2026-11-16"
+    },
+    {
       "title": "Registered Nurse (RN) -OR General Surgery",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1573,14 +1581,6 @@
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167411/registered-nurse-rn-med-surg-a3",
-      "posted": "2026-11-12"
-    },
-    {
-      "title": "Registered Nurse (RN) - NICU",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167398/registered-nurse-rn-nicu",
       "posted": "2026-11-12"
     },
     {
@@ -2022,46 +2022,6 @@
       "location": "New Britain, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166422/registered-nurse-acute-rn-neonatal-intensive-care-unit-nicu",
       "posted": "2026-10-28"
-    },
-    {
-      "title": "Surgical Critical Care - Nurse Practitioner or Physician Assistant",
-      "role": "APRN",
-      "employer": "Hartford HealthCare",
-      "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166348/surgical-critical-care-nurse-practitioner-or-physician-assistant",
-      "posted": "2026-10-27"
-    },
-    {
-      "title": "Nursing Professional Development Practitioner (RN, MSN)",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166340/nursing-professional-development-practitioner-rn-msn",
-      "posted": "2026-10-27"
-    },
-    {
-      "title": "Hematology Oncology- Registered Nurse-Ambulatory- 24hr",
-      "role": "RN",
-      "employer": "Connecticut Children's",
-      "location": "Hartford, CT, United States",
-      "url": "https://fa-evav-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/connecticutchildrenscareers/job/5842",
-      "posted": "2026-10-27"
-    },
-    {
-      "title": "Registered Nurse (RN) - Emergency Room",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Manchester, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166347/registered-nurse-rn-emergency-room",
-      "posted": "2026-10-27"
-    },
-    {
-      "title": "Inpatient Med Psych- Staff Nurse- Per Diem",
-      "role": "RN",
-      "employer": "Connecticut Children's",
-      "location": "Hartford, CT, United States",
-      "url": "https://fa-evav-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/connecticutchildrenscareers/job/5792",
-      "posted": "2026-10-27"
     }
   ]
 }
