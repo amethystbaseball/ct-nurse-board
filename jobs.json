@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-28T04:03:42",
-  "generated_display": "December 28, 2026 at 04:03 AM",
+  "generated_at": "2026-12-28T15:15:59",
+  "generated_display": "December 28, 2026 at 03:15 PM",
   "counts": {
-    "total": 246,
-    "rn": 202,
+    "total": 249,
+    "rn": 205,
     "aprn": 44
   },
   "jobs": [
+    {
+      "title": "Registered Nurse Advisor - Clinical Documentation Integrity Program",
+      "role": "RN",
+      "employer": "VA Connecticut (Federal)",
+      "location": "West Haven, Connecticut",
+      "url": "https://www.usajobs.gov:443/job/897929100",
+      "posted": "2026-12-28"
+    },
     {
       "title": "Registered Nurse- Infection Preventionist",
       "role": "RN",
@@ -64,6 +72,14 @@
       "posted": "2026-12-23"
     },
     {
+      "title": "Registered Nurse  (RN) - Shea Per Diem",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Willimantic, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169657/registered-nurse-rn-shea-per-diem",
+      "posted": "2026-12-23"
+    },
+    {
       "title": "Staff RN Observation/Overflow, Fulltime Days",
       "role": "RN",
       "employer": "Stamford Health",
@@ -88,11 +104,27 @@
       "posted": "2026-12-22"
     },
     {
+      "title": "Registered Nurse (RN, Psych, Acute, Crisis) - Emergency Department",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169607/registered-nurse-rn-psych-acute-crisis-emergency-department",
+      "posted": "2026-12-22"
+    },
+    {
       "title": "Staff Nurse - PACU - 40hr",
       "role": "RN",
       "employer": "Connecticut Children's",
       "location": "Hartford, CT, United States",
       "url": "https://fa-evav-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/connecticutchildrenscareers/job/5618",
+      "posted": "2026-12-22"
+    },
+    {
+      "title": "Registered Nurse (RN) - Urology",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169600/registered-nurse-rn-urology",
       "posted": "2026-12-22"
     },
     {
@@ -160,6 +192,14 @@
       "posted": "2026-12-18"
     },
     {
+      "title": "Registered Nurse (RN) - OR Ambulatory PACU",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169431/registered-nurse-rn-or-ambulatory-pacu",
+      "posted": "2026-12-18"
+    },
+    {
       "title": "Neighborhood Health Primary Care - APRN or PA - Nurse Practitioner / Physician Assistant",
       "role": "APRN",
       "employer": "Hartford HealthCare",
@@ -224,12 +264,12 @@
       "posted": "2026-12-17"
     },
     {
-      "title": "Clinical Operations Resource RN - Quality and Safety",
+      "title": "Registered Nurse(RN) - Adult Psych",
       "role": "RN",
       "employer": "Hartford HealthCare",
-      "location": "Wethersfield, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169396/clinical-operations-resource-rn-quality-and-safety",
-      "posted": "2026-12-17"
+      "location": "Westport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169295/registered-nurse-rn-adult-psych",
+      "posted": "2026-12-16"
     },
     {
       "title": "Registered Nurse (RN) - Behavioral Health",
@@ -280,11 +320,19 @@
       "posted": "2026-12-16"
     },
     {
-      "title": "Registered Nurse (RN)  - Medical Telemetry/Stroke",
+      "title": "Registered Nurse (RN) - Medical Telemetry/Stroke",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Meriden, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169255/registered-nurse-rn-medical-telemetry-stroke",
+      "url": "https://www.hhccareers.org/us/en/job/26169256/registered-nurse-rn-medical-telemetry-stroke",
+      "posted": "2026-12-16"
+    },
+    {
+      "title": "Registered Nurse (RN) - Observation Unit",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Meriden, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169278/registered-nurse-rn-observation-unit",
       "posted": "2026-12-16"
     },
     {
@@ -408,6 +456,14 @@
       "posted": "2026-12-14"
     },
     {
+      "title": "Registered Nurse (RN) - Medicine StepDown",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Hartford, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169151/registered-nurse-rn-medicine-stepdown",
+      "posted": "2026-12-14"
+    },
+    {
       "title": "Registered Nurse (RN, GN) - Medical Cardiology",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -453,14 +509,6 @@
       "employer": "Hartford HealthCare",
       "location": "East Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169074/primary-care-rn",
-      "posted": "2026-12-11"
-    },
-    {
-      "title": "Registered Nurse (RN) - Shea Per Diem",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Willimantic, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169063/registered-nurse-rn-shea-per-diem",
       "posted": "2026-12-11"
     },
     {
@@ -582,14 +630,6 @@
       "location": "Wallingford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26168957/physician-assistant-or-nurse-practitioner-cardiac-electrophysiology",
       "posted": "2026-12-10"
-    },
-    {
-      "title": "RN Emergency Deaprtment",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "New Britain, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168879/rn-emergency-deaprtment",
-      "posted": "2026-12-09"
     },
     {
       "title": "Neonatal Nurse Practitioner/Physician Assistant - Backus Hospital NICU Norwich - Per Diem",
@@ -928,6 +968,14 @@
       "posted": "2026-12-03"
     },
     {
+      "title": "Registered Nurse (RN) - Surgical ICU",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Hartford, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168503/registered-nurse-rn-surgical-icu",
+      "posted": "2026-12-03"
+    },
+    {
       "title": "Registered Nurse (RN) - Cardiac Laboratory Adult",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -984,14 +1032,6 @@
       "posted": "2026-12-02"
     },
     {
-      "title": "Registered Nurse (RN) - OR Ambulatory PACU",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168393/registered-nurse-rn-or-ambulatory-pacu",
-      "posted": "2026-12-02"
-    },
-    {
       "title": "Registered Nurse (RN, GN) - Step Down Medicine",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1021,14 +1061,6 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26168326/registered-nurse-rn-cardiology-arrhythmia",
-      "posted": "2026-12-01"
-    },
-    {
-      "title": "Staff RN L&D, Per Diem Mid-Shift 11am to 11pm",
-      "role": "RN",
-      "employer": "Stamford Health",
-      "location": "Stamford, CT, United States",
-      "url": "https://fa-ewfb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/6861",
       "posted": "2026-12-01"
     },
     {
@@ -1076,7 +1108,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168344/registered-nurse-rn-neurosurgical-icu",
+      "url": "https://www.hhccareers.org/us/en/job/26168356/registered-nurse-rn-neurosurgical-icu",
       "posted": "2026-12-01"
     },
     {
@@ -1173,14 +1205,6 @@
       "employer": "Stamford Health",
       "location": "Stamford, CT, United States",
       "url": "https://fa-ewfb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/6594",
-      "posted": "2026-11-27"
-    },
-    {
-      "title": "Staff RN Maternity, Fulltime Nights",
-      "role": "RN",
-      "employer": "Stamford Health",
-      "location": "Stamford, CT, United States",
-      "url": "https://fa-ewfb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Careers/job/6970",
       "posted": "2026-11-27"
     },
     {
@@ -1344,6 +1368,14 @@
       "posted": "2026-11-20"
     },
     {
+      "title": "RN Emergency Department",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Meriden, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26167882/rn-emergency-department",
+      "posted": "2026-11-20"
+    },
+    {
       "title": "Registered Nurse (RN) / Electrophysiology",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1480,11 +1512,11 @@
       "posted": "2026-11-16"
     },
     {
-      "title": "Registered Nurse (RN) -OR General Surgery",
+      "title": "Registered Nurse (RN)- OR General Surgery",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167534/registered-nurse-rn-or-general-surgery",
+      "url": "https://www.hhccareers.org/us/en/job/26167535/registered-nurse-rn-or-general-surgery",
       "posted": "2026-11-16"
     },
     {
@@ -1518,14 +1550,6 @@
       "location": "Manchester, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167460/registered-nurse-mmh-icu",
       "posted": "2026-11-13"
-    },
-    {
-      "title": "Assistant Nurse Manager (RN) - Behavioral Health",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Vernon, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167391/assistant-nurse-manager-rn-behavioral-health",
-      "posted": "2026-11-12"
     },
     {
       "title": "Nurse Practitioner/Physician Assistant - Hemostasis Thrombosis - 40hrs",
@@ -1572,7 +1596,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Mansfield Center, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167346/registered-nurse-rn-inpatient-adult-unit",
+      "url": "https://www.hhccareers.org/us/en/job/26167348/registered-nurse-rn-inpatient-adult-unit",
       "posted": "2026-11-12"
     },
     {
@@ -1588,7 +1612,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Mansfield Center, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167353/registered-nurse-rn-inpatient-child-adolescent-unit",
+      "url": "https://www.hhccareers.org/us/en/job/26167355/registered-nurse-rn-inpatient-child-adolescent-unit",
       "posted": "2026-11-12"
     },
     {
@@ -1645,14 +1669,6 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167195/transplant-surgery-nights-physician-assistant-or-nurse-practitioner",
-      "posted": "2026-11-10"
-    },
-    {
-      "title": "Registered Nurse Resident Acute (RN, GN) - Critical Care Unit",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "New Britain, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167168/registered-nurse-resident-acute-rn-gn-critical-care-unit",
       "posted": "2026-11-10"
     },
     {
@@ -1949,6 +1965,14 @@
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166561/registered-nurse-rn-gn-bone-and-joint-inpatient",
+      "posted": "2026-10-29"
+    },
+    {
+      "title": "Registered Nurse (RN) - Urology",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Farmington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26166571/registered-nurse-rn-urology",
       "posted": "2026-10-29"
     },
     {
