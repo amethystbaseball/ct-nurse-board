@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T14:19:13",
-  "generated_display": "January 01, 2027 at 02:19 PM",
+  "generated_at": "2027-01-01T23:06:58",
+  "generated_display": "January 01, 2027 at 11:06 PM",
   "counts": {
-    "total": 242,
-    "rn": 198,
+    "total": 245,
+    "rn": 201,
     "aprn": 44
   },
   "jobs": [
@@ -37,6 +37,14 @@
       "employer": "Hartford HealthCare",
       "location": "Manchester, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169913/registered-nurse-rn-pdm-or-general-surgery",
+      "posted": "2026-12-30"
+    },
+    {
+      "title": "Registered Nurse (RN) - Inpatient Child/Adolescent Unit",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Mansfield Center, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26169967/registered-nurse-rn-inpatient-child-adolescent-unit",
       "posted": "2026-12-30"
     },
     {
@@ -116,7 +124,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169796/registered-nurse-rn-critical-care",
+      "url": "https://www.hhccareers.org/us/en/job/26169795/registered-nurse-rn-critical-care",
       "posted": "2026-12-28"
     },
     {
@@ -124,7 +132,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169791/registered-nurse-rn-child-inpatient",
+      "url": "https://www.hhccareers.org/us/en/job/26169790/registered-nurse-rn-child-inpatient",
       "posted": "2026-12-28"
     },
     {
@@ -204,7 +212,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169676/registered-nurse-rn-nicu-per-diem",
+      "url": "https://www.hhccareers.org/us/en/job/26169673/registered-nurse-rn-nicu-per-diem",
       "posted": "2026-12-23"
     },
     {
@@ -221,14 +229,6 @@
       "employer": "Hartford HealthCare",
       "location": "Meriden, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169558/registered-nurse-rn-emergency-response-star-nurse",
-      "posted": "2026-12-22"
-    },
-    {
-      "title": "Registered Nurse (RN) - GI Endoscopy",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169591/registered-nurse-rn-gi-endoscopy",
       "posted": "2026-12-22"
     },
     {
@@ -269,14 +269,6 @@
       "employer": "Hartford HealthCare",
       "location": "New Britain, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169577/registered-nurse-rn-med-surg-per-diem",
-      "posted": "2026-12-22"
-    },
-    {
-      "title": "Registered Nurse (RN) - Urology",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169600/registered-nurse-rn-urology",
       "posted": "2026-12-22"
     },
     {
@@ -493,14 +485,6 @@
       "employer": "Hartford HealthCare",
       "location": "Meriden, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26169278/registered-nurse-rn-observation-unit",
-      "posted": "2026-12-16"
-    },
-    {
-      "title": "Registered Nurse (RN) -OR General Surgery",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169281/registered-nurse-rn-or-general-surgery",
       "posted": "2026-12-16"
     },
     {
@@ -972,7 +956,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "New Britain, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168650/registered-nurse-acute-rn-labor-and-delivery",
+      "url": "https://www.hhccareers.org/us/en/job/26168645/registered-nurse-acute-rn-labor-and-delivery",
       "posted": "2026-12-07"
     },
     {
@@ -1072,6 +1056,14 @@
       "posted": "2026-12-04"
     },
     {
+      "title": "Assistant Nurse Manager (RN) -  Medicine",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Hartford, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168517/assistant-nurse-manager-rn-medicine",
+      "posted": "2026-12-03"
+    },
+    {
       "title": "Registered Nurse (RN) - Cardiac Laboratory",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1092,7 +1084,15 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168478/registered-nurse-rn-cardiac-laboratory-adult",
+      "url": "https://www.hhccareers.org/us/en/job/26168476/registered-nurse-rn-cardiac-laboratory-adult",
+      "posted": "2026-12-03"
+    },
+    {
+      "title": "Registered Nurse (RN) - Adolescent Psych",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Westport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168516/registered-nurse-rn-adolescent-psych",
       "posted": "2026-12-03"
     },
     {
@@ -1280,12 +1280,28 @@
       "posted": "2026-11-30"
     },
     {
+      "title": "Registered Nurse (RN) - Medical/Neuro ICU",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Hartford, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168212/registered-nurse-rn-medical-neuro-icu",
+      "posted": "2026-11-30"
+    },
+    {
       "title": "Registered Nurse (RN) -  Medical-Neuro ICU",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168210/registered-nurse-rn-medical-neuro-icu",
+      "url": "https://www.hhccareers.org/us/en/job/26168211/registered-nurse-rn-medical-neuro-icu",
       "posted": "2026-11-30"
+    },
+    {
+      "title": "Registered Nurse (RN) - GI Endoscopy",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Norwich, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26168165/registered-nurse-rn-gi-endoscopy",
+      "posted": "2026-11-27"
     },
     {
       "title": "Staff RN Emergency Department, Fulltime Nights",
@@ -1528,6 +1544,14 @@
       "posted": "2026-11-16"
     },
     {
+      "title": "Registered Nurse (RN) - OR General Surgery",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Bridgeport, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26167533/registered-nurse-rn-or-general-surgery",
+      "posted": "2026-11-16"
+    },
+    {
       "title": "Registered Nurse (RN)- OR General Surgery",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1621,14 +1645,6 @@
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26167411/registered-nurse-rn-med-surg-a3",
-      "posted": "2026-11-12"
-    },
-    {
-      "title": "Registered Nurse (RN) - Inpatient Child/Adolescent Unit",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Mansfield Center, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26167359/registered-nurse-rn-inpatient-child-adolescent-unit",
       "posted": "2026-11-12"
     },
     {
@@ -1925,6 +1941,14 @@
       "employer": "Hartford HealthCare",
       "location": "Bridgeport, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166731/registered-nurse-rn-acute-rehab",
+      "posted": "2026-11-03"
+    },
+    {
+      "title": "Registered Nurse (RN) - Float Pool",
+      "role": "RN",
+      "employer": "Hartford HealthCare",
+      "location": "Torrington, Connecticut",
+      "url": "https://www.hhccareers.org/us/en/job/26166766/registered-nurse-rn-float-pool",
       "posted": "2026-11-03"
     },
     {
