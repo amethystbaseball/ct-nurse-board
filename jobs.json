@@ -1,12 +1,20 @@
 {
-  "generated_at": "2027-01-01T23:06:58",
-  "generated_display": "January 01, 2027 at 11:06 PM",
+  "generated_at": "2027-01-02T04:15:15",
+  "generated_display": "January 02, 2027 at 04:15 AM",
   "counts": {
-    "total": 245,
-    "rn": 201,
+    "total": 242,
+    "rn": 198,
     "aprn": 44
   },
   "jobs": [
+    {
+      "title": "Oncology Registered Nurse",
+      "role": "RN",
+      "employer": "Trinity Health Of New England",
+      "location": "Saint Francis Hospital - Hartford, CT",
+      "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Hospital---Hartford-CT/Oncology-Registered-Nurse_00715625",
+      "posted": "2026-12-31"
+    },
     {
       "title": "Registered Nurse (RN) - Medical Oncology",
       "role": "RN",
@@ -124,7 +132,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Bridgeport, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169795/registered-nurse-rn-critical-care",
+      "url": "https://www.hhccareers.org/us/en/job/26169796/registered-nurse-rn-critical-care",
       "posted": "2026-12-28"
     },
     {
@@ -132,7 +140,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169790/registered-nurse-rn-child-inpatient",
+      "url": "https://www.hhccareers.org/us/en/job/26169791/registered-nurse-rn-child-inpatient",
       "posted": "2026-12-28"
     },
     {
@@ -184,6 +192,14 @@
       "posted": "2026-12-23"
     },
     {
+      "title": "Registered Nurse Orthopedic",
+      "role": "RN",
+      "employer": "Trinity Health Of New England",
+      "location": "Saint Francis Hospital - Hartford, CT",
+      "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Hospital---Hartford-CT/Registered-Nurse-Orthopedic_00714556",
+      "posted": "2026-12-23"
+    },
+    {
       "title": "RN Emergency Department (per diem)",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -212,7 +228,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26169673/registered-nurse-rn-nicu-per-diem",
+      "url": "https://www.hhccareers.org/us/en/job/26169676/registered-nurse-rn-nicu-per-diem",
       "posted": "2026-12-23"
     },
     {
@@ -956,7 +972,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "New Britain, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168645/registered-nurse-acute-rn-labor-and-delivery",
+      "url": "https://www.hhccareers.org/us/en/job/26168650/registered-nurse-acute-rn-labor-and-delivery",
       "posted": "2026-12-07"
     },
     {
@@ -1008,14 +1024,6 @@
       "posted": "2026-12-04"
     },
     {
-      "title": "Primary Care RN PPV Torrington",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168595/primary-care-rn-ppv-torrington",
-      "posted": "2026-12-04"
-    },
-    {
       "title": "Registered Nurse - Emergency Room General",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1056,14 +1064,6 @@
       "posted": "2026-12-04"
     },
     {
-      "title": "Assistant Nurse Manager (RN) -  Medicine",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168517/assistant-nurse-manager-rn-medicine",
-      "posted": "2026-12-03"
-    },
-    {
       "title": "Registered Nurse (RN) - Cardiac Laboratory",
       "role": "RN",
       "employer": "Hartford HealthCare",
@@ -1084,7 +1084,7 @@
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Norwich, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168476/registered-nurse-rn-cardiac-laboratory-adult",
+      "url": "https://www.hhccareers.org/us/en/job/26168478/registered-nurse-rn-cardiac-laboratory-adult",
       "posted": "2026-12-03"
     },
     {
@@ -1280,19 +1280,11 @@
       "posted": "2026-11-30"
     },
     {
-      "title": "Registered Nurse (RN) - Medical/Neuro ICU",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168212/registered-nurse-rn-medical-neuro-icu",
-      "posted": "2026-11-30"
-    },
-    {
       "title": "Registered Nurse (RN) -  Medical-Neuro ICU",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26168211/registered-nurse-rn-medical-neuro-icu",
+      "url": "https://www.hhccareers.org/us/en/job/26168210/registered-nurse-rn-medical-neuro-icu",
       "posted": "2026-11-30"
     },
     {
@@ -1944,28 +1936,12 @@
       "posted": "2026-11-03"
     },
     {
-      "title": "Registered Nurse (RN) - Float Pool",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Torrington, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166766/registered-nurse-rn-float-pool",
-      "posted": "2026-11-03"
-    },
-    {
       "title": "Registered Nurse (RN) - Pre Admission Testing  (Per Diem)",
       "role": "RN",
       "employer": "Hartford HealthCare",
       "location": "Niantic, Connecticut",
       "url": "https://www.hhccareers.org/us/en/job/26166732/registered-nurse-rn-pre-admission-testing-per-diem",
       "posted": "2026-11-03"
-    },
-    {
-      "title": "Registered Nurse (RN, GN) - Medicine (Per Diem)",
-      "role": "RN",
-      "employer": "Hartford HealthCare",
-      "location": "Hartford, Connecticut",
-      "url": "https://www.hhccareers.org/us/en/job/26166704/registered-nurse-rn-gn-medicine-per-diem",
-      "posted": "2026-11-02"
     }
   ]
 }
